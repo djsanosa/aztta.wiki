@@ -7,4 +7,4 @@ Welcome to the aztta wiki!
 
 ## Development pillars
 - Pillar 1: Everything needs to be testable without a headset
-- Pillar 2: Developers need to use this software
+- Pillar 2: Developers need to use the software as they develop it
