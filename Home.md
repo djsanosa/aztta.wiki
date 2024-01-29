@@ -5,4 +5,4 @@ Welcome to the aztta wiki!
 - Dynamic resource availability (e.g. show/hide)
 
 ## Development pillars
-- Everything needs to be testable without a VR headset
+- Everything needs to be testable without a headset
